@@ -95,12 +95,12 @@ table {
 .text{
     font-size: 100px;
     position: absolute;
-    color:#b2abab11;
+    color:#33333355;
 top:80%;
 }
 
 .text:hover {
-    color:#b2ababa7;
+    color:#777777dd;
 }
 
 @media (max-width: 1050px) {
